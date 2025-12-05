@@ -1,0 +1,5 @@
+{
+  "name": "VR180 沉浸式播放器",
+  "description": "轻量级网页版 VR 视频播放器，专注于 180° 内容。支持拖拽播放，兼容 VR180 和 360 格式，支持左右 (SBS) 3D 解码，并可通过滚轮调整视场角。",
+  "requestFramePermissions": []
+}
